@@ -10,7 +10,7 @@ docker run --rm -it \
 ghcr.io/dmunozv04/isponsorblocktv \
 --setup
 ```
-## Run
+### Run
 ```sh
 docker pull ghcr.io/dmunozv04/isponsorblocktv
 docker run -d \
@@ -37,12 +37,11 @@ launchctl unload ~/Library/LaunchAgents/com.dmunozv04.iSponsorBlockTV.plist
 rm ~/Library/LaunchAgents/com.dmunozv04.iSponsorBlockTV.plist
 rm -r ~/iSponsorBlockTV
 ```
-## From source
-
+# From source
+### Install
 You need to install [python](https://www.python.org/downloads/) first, and to make it available in your PATH. After, clone the repo.
 Then you need to download the dependencies with pip: 
 ```python3 -m pip install -r requirements.txt```
 Lastly, run ```main.py```
-
 ### Setup
 run ```main.py --setup```
