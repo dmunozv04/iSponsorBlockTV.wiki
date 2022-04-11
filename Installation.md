@@ -30,7 +30,8 @@ wget https://github.com/dmunozv04/iSponsorBlockTV/releases/latest/download/iSpon
 chmod +x iSponsorBlockTV
 ./iSponsorBlockTV --macos_install
 ```
-And follow the steps. This will load the script on login, if you want to **uninstall** run:
+And follow the steps. This will load the script on login.
+### Uninstall
 ```sh
 launchctl unload ~/Library/LaunchAgents/com.dmunozv04.iSponsorBlockTV.plist
 rm ~/Library/LaunchAgents/com.dmunozv04.iSponsorBlockTV.plist
