@@ -1,0 +1,6 @@
+  * [Installation](./Installation)
+    * [Docker](./Installation-docker)
+    * [macOS](./Installation-macOS)
+    * [From source](./Installation-from-source)
+  * [Roadmap](./Roadmap)
+  * [Config file](./Config-file)
