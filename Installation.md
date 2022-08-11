@@ -26,7 +26,7 @@ Run:
 ```sh
 mkdir ~/iSponsorBlockTV
 cd ~/iSponsorBlockTV
-wget https://github.com/dmunozv04/iSponsorBlockTV/releases/latest/download/iSponsorBlockTV
+wget https://github.com/dmunozv04/iSponsorBlockTV/releases/download/v0.1/iSponsorBlockTV-macos
 chmod +x iSponsorBlockTV
 ./iSponsorBlockTV --macos_install
 ```
