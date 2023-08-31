@@ -7,6 +7,7 @@ This is because the config file, and the way this application connects to your d
 - Your target device and server don't have to be on the same network anymore. This now works over the internet.
 - The config file has changed. You will need to update it (you can do it with the help of the new configurator tool)
 - A YouTube API key is now only required if you want to use the channel whitelist feature. If you don't want to use it, you can leave it blank.
+- When running this program, you won't be able to view YouTube shorts. This is a limitation made by YouTube, and there's nothing I can do about it.
 
 ## How to migrate
 ## _Warning: you'll need to add ALL your devices again since the method of connecting to them has changed._
