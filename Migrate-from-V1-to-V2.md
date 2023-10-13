@@ -50,7 +50,7 @@ The container doesn't need the `--net=host` flag anymore, so you can run it like
 docker run -d \
 --name iSponsorBlockTV \
 --restart=unless-stopped \
--v /PATH_TO_YOUR_CONFIG.json:/app/config.json \
+-v /PATH_TO_YOUR_DATA_DIR:/app/data \
 ghcr.io/dmunozv04/isponsorblocktv
 ```
 
