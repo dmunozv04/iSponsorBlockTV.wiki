@@ -3,7 +3,7 @@ This is because the config file, and the way this application connects to your d
 
 ## The changes
 
-- iSponsorBlockYT now supports every YouTube TV client, not just the Apple TV one. This means that you can now use this with many other devices, like smart TV's and consoles.
+- iSponsorBlockTV now supports every YouTube TV client, not just the Apple TV one. This means that you can now use this with many other devices, like smart TV's and consoles.
 - Your target device and server don't have to be on the same network anymore. This now works over the internet.
 - The config file has changed location. You will need to update it.
 - A YouTube API key is now only required if you want to use the channel whitelist feature. If you don't want to use it, you can leave it blank.
