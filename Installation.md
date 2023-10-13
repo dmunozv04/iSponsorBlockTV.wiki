@@ -5,7 +5,7 @@ Use one of the configurators to add devices and configure options.
 ### Using the new graphical configurator tool:
 You can use the graphical setup wizard (powered by [textual](https://github.com/Textualize/textual)).
 If you want to auto discover your device, you need to run the container with the `--net=host` flag. This only works on linux.
-```Shell
+
 Run it with the following command:
 ```Shell
 docker run --rm -it \
