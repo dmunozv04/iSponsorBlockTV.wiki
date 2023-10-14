@@ -14,7 +14,7 @@ docker run --rm -it \
 ghcr.io/dmunozv04/isponsorblocktv \
 --setup
 ```
-### Using the cli configurator tool:
+### Using the text-based cli configurator tool:
 This is a great option if you experience issues with the graphical configurator
 Docker users can run it with the following command:
 ```Shell
