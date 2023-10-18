@@ -1,6 +1,6 @@
 # Docker
 
-There are two basic steps to install iSponsorBlockTV using Docker. Step 1 involves creating a config.yml file using the graphical configuation or command-line tools. Step 2 involves creating and running the service via docker compose or run. In both steps, you will need to enter the pathway to your iSponsorBlockTV data directory. Alternatively, you can install iSponsorBlock from the source. 
+There are two basic steps to install iSponsorBlockTV using Docker. Step 1 involves creating a config.json file using the graphical configuation or command-line tools. Step 2 involves creating and running the service via docker compose or run. In both steps, you will need to enter the pathway to your iSponsorBlockTV data directory. Alternatively, you can install iSponsorBlock from the source. 
 
 ## Step 1: Create a config file
 Choose one of the following configurators to add devices and configure options.
