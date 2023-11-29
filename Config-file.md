@@ -1,1 +1,1 @@
-TODO
+A template config file can be found [here](https://github.com/dmunozv04/iSponsorBlockTV/blob/main/config.json.template)
