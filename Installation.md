@@ -33,7 +33,6 @@ Note, the CLI will ask you for a TV Link Code. You can find this on your Device'
 
 ### Option 1: Using docker-compose
 ```YAML
-version: '3.3'
 services:
     iSponsorBlockTV:
         image: ghcr.io/dmunozv04/isponsorblocktv
