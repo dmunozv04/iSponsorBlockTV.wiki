@@ -28,6 +28,7 @@ ghcr.io/dmunozv04/isponsorblocktv \
 --setup-cli
 ```
 Note, the CLI will ask you for a TV Link Code. You can find this on your Device's Youtube app, by going to Settings -> Link with TV code
+## Step 2: Install and run the iSponsorBlockTV Docker service
 
 ### Option 1: Using docker-compose
 ```YAML
