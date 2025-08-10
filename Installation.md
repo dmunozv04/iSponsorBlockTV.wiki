@@ -45,7 +45,7 @@ services:
 Similar to Step 1, create a config file
 
 ```Shell
-docker compose run iSponsorBlockTV --setup-cli
+docker compose run iSponsorBlockTV --setup
 ```
 
 After completing setup, use `docker-compose up -d` to start.
