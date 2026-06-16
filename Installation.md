@@ -239,7 +239,7 @@ It's recommended to set up a service using systemd, or another service manager, 
 
 ## Install
 
-You need to install [python](https://www.python.org/downloads/) version 3.9 or higher first, and to make it available in your PATH. After, clone the repo.
+You need to install [python](https://www.python.org/downloads/) version 3.11 or higher first, and to make it available in your PATH. After, clone the repo.
 Then you need to download the dependencies with pip:
 ```python3 -m pip install -r requirements.txt```
 Or
