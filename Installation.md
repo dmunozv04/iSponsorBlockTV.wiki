@@ -57,7 +57,7 @@ Similar to Step 1, create a config file
 docker compose run iSponsorBlockTV --setup
 ```
 
-After completing setup, use `docker-compose up -d` to start.
+After completing setup, use `docker compose up -d` to start.
 
 ### Option 2: Using docker run
 
